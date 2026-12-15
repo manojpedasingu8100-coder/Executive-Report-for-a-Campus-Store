@@ -1,0 +1,61 @@
+order_id,date,region,category,product,quantity,unit_price,revenue
+ORD0025,2026-11-02,South Campus,Stationery,Notebook,4,4.5,18.0
+ORD0059,2026-11-02,North Campus,Stationery,Highlighters,2,5.75,11.5
+ORD0003,2026-11-03,North Campus,Electronics,Earbuds,3,29.99,89.97
+ORD0005,2026-11-03,South Campus,Apparel,T-Shirt,5,17.5,87.5
+ORD0011,2026-11-03,North Campus,Stationery,Pen Pack,2,3.25,6.5
+ORD0015,2026-11-03,North Campus,Stationery,Highlighters,4,5.75,23.0
+ORD0032,2026-11-03,North Campus,Electronics,USB-C Cable,3,12.99,38.97
+ORD0037,2026-11-03,North Campus,Stationery,Pen Pack,1,3.25,3.25
+ORD0047,2026-11-03,North Campus,Electronics,Power Bank,1,34.5,34.5
+ORD0006,2026-11-04,South Campus,Electronics,USB-C Cable,4,12.99,51.96
+ORD0008,2026-11-04,North Campus,Stationery,Highlighters,3,5.75,17.25
+ORD0013,2026-11-04,South Campus,Electronics,USB-C Cable,3,12.99,38.97
+ORD0038,2026-11-04,South Campus,Stationery,Pen Pack,5,3.25,16.25
+ORD0048,2026-11-04,South Campus,Stationery,Pen Pack,5,3.25,16.25
+ORD0053,2026-11-04,South Campus,Apparel,T-Shirt,2,17.5,35.0
+ORD0058,2026-11-04,North Campus,Electronics,USB-C Cable,5,12.99,64.95
+ORD0001,2026-11-05,South Campus,Electronics,Earbuds,1,29.99,29.99
+ORD0016,2026-11-05,South Campus,Apparel,Cap,4,14.0,56.0
+ORD0021,2026-11-05,South Campus,Stationery,Notebook,1,4.5,4.5
+ORD0024,2026-11-05,North Campus,Apparel,T-Shirt,5,17.5,87.5
+ORD0027,2026-11-05,North Campus,Apparel,T-Shirt,2,17.5,35.0
+ORD0031,2026-11-05,North Campus,Electronics,Power Bank,1,34.5,34.5
+ORD0034,2026-11-05,North Campus,Electronics,Power Bank,4,34.5,138.0
+ORD0040,2026-11-05,North Campus,Apparel,Cap,4,14.0,56.0
+ORD0041,2026-11-05,South Campus,Apparel,Cap,1,14.0,14.0
+ORD0043,2026-11-05,North Campus,Apparel,Cap,2,14.0,28.0
+ORD0051,2026-11-05,South Campus,Stationery,Notebook,1,4.5,4.5
+ORD0002,2026-11-06,South Campus,Stationery,Highlighters,5,5.75,28.75
+ORD0017,2026-11-06,North Campus,Apparel,T-Shirt,2,17.5,35.0
+ORD0020,2026-11-06,North Campus,Stationery,Pen Pack,1,3.25,3.25
+ORD0023,2026-11-06,South Campus,Apparel,Hoodie,5,38.0,190.0
+ORD0028,2026-11-06,North Campus,Apparel,Hoodie,2,38.0,76.0
+ORD0033,2026-11-06,North Campus,Stationery,Highlighters,3,5.75,17.25
+ORD0035,2026-11-06,South Campus,Apparel,Hoodie,4,38.0,152.0
+ORD0039,2026-11-06,North Campus,Stationery,Pen Pack,1,3.25,3.25
+ORD0044,2026-11-06,South Campus,Electronics,Power Bank,1,34.5,34.5
+ORD0009,2026-11-07,South Campus,Stationery,Highlighters,2,5.75,11.5
+ORD0018,2026-11-07,South Campus,Apparel,Hoodie,3,38.0,114.0
+ORD0019,2026-11-07,South Campus,Electronics,Earbuds,1,29.99,29.99
+ORD0045,2026-11-07,North Campus,Stationery,Pen Pack,2,3.25,6.5
+ORD0004,2026-11-08,South Campus,Electronics,Earbuds,4,29.99,119.96
+ORD0022,2026-11-08,North Campus,Stationery,Notebook,2,4.5,9.0
+ORD0030,2026-11-08,South Campus,Stationery,Highlighters,5,5.75,28.75
+ORD0036,2026-11-08,North Campus,Apparel,Hoodie,1,38.0,38.0
+ORD0042,2026-11-08,North Campus,Apparel,T-Shirt,2,17.5,35.0
+ORD0052,2026-11-08,South Campus,Electronics,Power Bank,5,34.5,172.5
+ORD0057,2026-11-08,North Campus,Apparel,Cap,2,14.0,28.0
+ORD0007,2026-11-09,South Campus,Stationery,Notebook,4,4.5,18.0
+ORD0010,2026-11-09,North Campus,Stationery,Highlighters,2,5.75,11.5
+ORD0012,2026-11-09,South Campus,Apparel,Hoodie,3,38.0,114.0
+ORD0014,2026-11-09,South Campus,Stationery,Highlighters,2,5.75,11.5
+ORD0026,2026-11-09,North Campus,Stationery,Pen Pack,3,3.25,9.75
+ORD0029,2026-11-09,South Campus,Stationery,Pen Pack,3,3.25,9.75
+ORD0046,2026-11-09,North Campus,Electronics,Earbuds,4,29.99,119.96
+ORD0049,2026-11-09,North Campus,Stationery,Notebook,4,4.5,18.0
+ORD0050,2026-11-09,North Campus,Stationery,Pen Pack,5,3.25,16.25
+ORD0054,2026-11-09,South Campus,Stationery,Pen Pack,1,3.25,3.25
+ORD0055,2026-11-09,North Campus,Stationery,Notebook,1,4.5,4.5
+ORD0056,2026-11-09,North Campus,Electronics,USB-C Cable,1,12.99,12.99
+ORD0060,2026-11-09,North Campus,Apparel,Hoodie,1,38.0,38.0

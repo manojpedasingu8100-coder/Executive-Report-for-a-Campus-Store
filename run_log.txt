@@ -1,0 +1,17 @@
+# Executive Report: Campus Store Sales
+
+**Period:** 2026-11-02 to 2026-11-09 | **Orders:** 60 | **Total revenue:** $2,562.46 | **Avg order:** $42.71
+
+*Data is synthetic (seed 42) - see `data/campus_store_sales.csv`.*
+
+## Key Findings
+- **Apparel** is the top category at $1,219.00 (48% of revenue).
+- Best day was **2026-11-06** ($540.00); weakest was **2026-11-02** ($29.50).
+- **South Campus** leads on total revenue; average order value is $34.88 (North) vs $52.27 (South).
+
+## 1. Revenue by Category
+![Category revenue](charts/category_revenue.png)
+
+- Apparel: $1,219.00
+- Electronics: $1,011.71
+
